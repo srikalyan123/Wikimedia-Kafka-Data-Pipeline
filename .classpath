@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="kafka-basics/src/main/java"/>
+	<classpathentry kind="src" path="kafka-consumer-opensearch/src/main/java/io/conduktor/demos/kafka"/>
+	<classpathentry kind="src" path="kafka-producer-wikimedia/src/main/java"/>
+	<classpathentry kind="src" path="kafka-streams-wikimedia/src/main/java"/>
+	<classpathentry kind="lib" path="gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
